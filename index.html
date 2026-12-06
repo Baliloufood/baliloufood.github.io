@@ -121,7 +121,10 @@ footer a{color:var(--br)}
 </div>
 <script>
 // Statistiques anonymes (GoatCounter, sans cookies). Les visites venant du QR code sont comptées sous "/scan-qr".
-window.goatcounter = { path: function (p) { return /[?&]qr\b/.test(location.search) ? '/scan-qr' : p; } };
+window.goatcounter = { path: function (p) {
+  if (/[?&]qr\b/.test(location.search)) return '/scan-qr';
+  if (/[?&]mail\b/.test(location.search)) return '/clic-mail-prospects';
+  return p; } };
 </script>
 <script data-goatcounter="https://baliloufood.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
