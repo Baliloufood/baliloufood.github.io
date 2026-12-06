@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Balilou Food;;;
+FN:Balilou Food
+ORG:Balilou Food - Traiteur événementiel
+TEL;TYPE=CELL,VOICE:+33749093729
+EMAIL;TYPE=INTERNET:baliloufood@hotmail.com
+URL:https://baliloufood.github.io/
+ADR;TYPE=WORK:;;;Romainville;;93230;France
+NOTE:Traiteur mariage afro-fusion en Île-de-France
+END:VCARD
